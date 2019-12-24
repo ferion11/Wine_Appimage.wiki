@@ -98,6 +98,6 @@
 
 `$ env WINEPREFIX=~/.wine32 sh ./winetricks win7`
 
-* Execute Logos (I wold disable all automatic updates):
+* Execute Logos (i would disable all automatic updates):
 
 `$ LC_ALL=C wine .wine32/drive_c/Logos/Logos.exe`
