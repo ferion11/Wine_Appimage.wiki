@@ -101,3 +101,9 @@
 * Execute Logos (i would disable all automatic updates):
 
 `$ LC_ALL=C wine .wine32/drive_c/Logos/Logos.exe`
+
+## References:
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=38306
+https://bugs.winehq.org/show_bug.cgi?id=47668
+https://www.phoronix.com/scan.php?page=news_item&px=Wine-Staging-4.21-Released
+https://community.logos.com/forums/t/121.aspx?PageIndex=41
