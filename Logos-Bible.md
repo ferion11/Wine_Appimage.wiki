@@ -2,7 +2,11 @@
 
 **NOTE:** For the Logos fix, you will need at least the 4.21 staging (because of this https://bugs.winehq.org/show_bug.cgi?id=47668) or other version that have ReOpenFile implementation.
 
-## Install and configure wine:
+## Automatic Installation:
+You can just use the script on https://github.com/ferion11/LogosLinuxInstaller/releases
+And it will get you from the start to the end.
+
+## Manual Install and configure wine:
 
 * Download wine-i386_x86_64-archlinux.AppImage from: https://github.com/ferion11/Wine_Appimage/releases
 
@@ -103,7 +107,7 @@
 `$ LC_ALL=C wine .wine32/drive_c/Logos/Logos.exe`
 
 ## References:
-https://appdb.winehq.org/objectManager.php?sClass=version&iId=38306
-https://bugs.winehq.org/show_bug.cgi?id=47668
-https://www.phoronix.com/scan.php?page=news_item&px=Wine-Staging-4.21-Released
-https://community.logos.com/forums/t/121.aspx?PageIndex=41
+https://appdb.winehq.org/objectManager.php?sClass=version&iId=38306 
+https://bugs.winehq.org/show_bug.cgi?id=47668 
+https://www.phoronix.com/scan.php?page=news_item&px=Wine-Staging-4.21-Released 
+https://community.logos.com/forums/t/121.aspx?PageIndex=41 
