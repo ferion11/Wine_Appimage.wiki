@@ -2,6 +2,11 @@
 
 **NOTE:** For the Logos fix, you will need at least the 4.21 staging (because of this https://bugs.winehq.org/show_bug.cgi?id=47668) or other version that have ReOpenFile implementation.
 
+## Portable version:
+if you want the portable version, you can get ii here: https://drive.google.com/drive/folders/1iD3flpZLIBC9S0UkNAS-lVJCizvreUgb
+
+On the portable version, you can just extract and use (start it using the Logos.sh inside the directory), you can have multiple copys working at the same machine (or USB flash drive), each one with its own Logos's user.
+
 ## Automatic Installation:
 You can just use the script on https://github.com/ferion11/LogosLinuxInstaller/releases
 And it will get you from the start to the end.
